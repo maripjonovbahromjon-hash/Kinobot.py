@@ -1,0 +1,2 @@
+# Kinobot.py
+Kinolar topadi
